@@ -1,1 +1,3 @@
 001.skip-tests-error.patch
+py313-repr-skip-mode.patch
+47.patch

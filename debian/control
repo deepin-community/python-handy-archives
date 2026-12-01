@@ -12,14 +12,13 @@ Build-Depends: debhelper-compat (= 13),
                python3-all,
                python3-coverage,
                python3-domdf-python-tools,
-               python3-importlib-metadata,
                python3-pytest,
                python3-pytest-cov,
                python3-pytest-datadir,
                python3-pytest-regressions,
                python3-pytest-timeout,
                python3-setuptools
-Standards-Version: 4.6.2
+Standards-Version: 4.7.2
 Homepage: https://github.com/domdfcoding/handy-archives
 Vcs-Browser: https://salsa.debian.org/python-team/packages/python-handy-archives
 Vcs-Git: https://salsa.debian.org/python-team/packages/python-handy-archives.git
